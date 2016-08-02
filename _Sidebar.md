@@ -1,4 +1,4 @@
-###[About](https://github.com/aganezov/CAMSA/wiki)
+###[About](https://github.com/aganezov/CAMSA/wiki/CAMSA)
 ###[Installation](https://github.com/aganezov/CAMSA/wiki/Installation)
 ###[Usage](https://github.com/aganezov/CAMSA/wiki/Usage)
 ###[Troubleshooting](https://github.com/aganezov/CAMSA/wiki/Troubleshooting)
