@@ -3,4 +3,5 @@
 ###[Usage](https://github.com/aganezov/CAMSA/wiki/Usage)
 ###[Utils](https://github.com/aganezov/CAMSA/wiki/Utils)
 ###[Troubleshooting](https://github.com/aganezov/CAMSA/wiki/Troubleshooting)
+###[Release notes](https://github.com/aganezov/CAMSA/wiki/Release-notes)
 ###[Feedback](https://github.com/aganezov/CAMSA/wiki/Feedback)
