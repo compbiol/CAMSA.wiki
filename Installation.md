@@ -48,7 +48,7 @@ Once this process is completed successfully, make sure that installation went fu
 
 This will install CAMSA and all the packages that it depends on. All scripts are added to the platform/user `bin` directory (usually `/usr/local/bin/` or `/usr/bin`). 
 
-Upgrading to a new CAMSA version
+Upgrading CAMSA to a new version
 ===
 
 To upgrade CAMSA to a new version simply run:
