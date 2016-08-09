@@ -3,7 +3,7 @@
 
 CAMSA installation will also provide a set of executable scripts, to work with CAMSA itself and the utilities, that might come in handy in pre/post data preparation/processing.
 
- > Note: only Linux and Mac OS were tested with respect to installation. If you are considering using CAMSA on windows -- please let us know, so we can use your help in testing it out and making available for everyone else.
+ > Note: only Linux and Mac OS were tested with respect to the installation process. If you are considering using CAMSA on windows -- please let us know, so we can use your help in testing it out and making available for everyone else.
 
 CAMSA supports both Python2 (2.7+) and Python3 (3.3+) out of the box. 
 
@@ -15,16 +15,20 @@ When using [virtual environment](http://docs.python-guide.org/en/latest/dev/virt
 
 To install open your terminal and type the following commands:
 
+```bash
     pip install virtualenv
     virtualenv camsa-env
     source camsa-env/bin/activate
     pip install camsa
+```
 
 This will install CAMSA and all the packages that it depends on. All scripts are added to the environment `bin` directory. If followed the installation code above, all scripts will be located in `camsa-env/bin`.
 
 Try running CAMSA, as follows, to see, that all the dependencies have been resolved and installed correctly:
 
+```bash
     camsa-env/bin/run_camsa.py --help
+```
 
 Platform wide installation
 ---
@@ -32,7 +36,9 @@ One can chose to make a platform / user wide installation, rather than going for
 
 To install open your terminal and type the following commands:
 
+```bash
     sudo pip install camsa
+```
 
 This will install CAMSA and all the packages that it depends on. All scripts are added to the platform/user `bin` directory (usually `/usr/local/bin/` or `/usr/bin`). 
 
@@ -41,15 +47,19 @@ Upgrading to a new CAMSA version
 
 To upgrade **CAMSA** to a new version simply run:
 
+```bash
     pip install -U camsa
-
-Make sure you current Python interpreter is the one, which was used for the installation. 
+```
 
 Uninstall
 ===
 To uninstall **CAMSA** simply run 
 
+```bash
     pip uninstall camsa
+```
 
-Make sure you current Python interpreter is the one, which was used for the installation. 
+Remarks
+===
+When working with `pip`, make sure, that the Python interpreter, from which this `pip` is coming from is the same Python interpreter, that was used during the installation process.
 
