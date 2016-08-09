@@ -51,7 +51,7 @@ This will install CAMSA and all the packages that it depends on. All scripts are
 Upgrading to a new CAMSA version
 ===
 
-To upgrade **CAMSA** to a new version simply run:
+To upgrade CAMSA to a new version simply run:
 
 ```bash
     pip install -U camsa
@@ -59,7 +59,7 @@ To upgrade **CAMSA** to a new version simply run:
 
 Uninstall
 ===
-To uninstall **CAMSA** simply run 
+To uninstall CAMSA simply run 
 
 ```bash
     pip uninstall camsa
