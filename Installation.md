@@ -40,6 +40,12 @@ To install open your terminal and type the following commands:
     sudo pip install camsa
 ```
 
+Once this process is completed successfully, make sure that installation went fully and correctly, by running:
+
+```bash
+    run_camsa.py --help
+```
+
 This will install CAMSA and all the packages that it depends on. All scripts are added to the platform/user `bin` directory (usually `/usr/local/bin/` or `/usr/bin`). 
 
 Upgrading to a new CAMSA version
