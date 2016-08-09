@@ -1,7 +1,7 @@
 
 **CAMSA** is distributed as standalone Python package with the help of [PyPI](https://pypi.python.org/pypi) platform. Installation process is thus very simple and is supported on all major platform, where Python language interpreter is available.
 
-CAMSA installation will also provide a set of executable scripts, to work with CAMSA itself and the utilities, that might come in handy in pre/post data preparation/processing.
+CAMSA installation provides a set of executable scripts, to work with CAMSA itself its utilities, that might come in handy in pre/post data preparation/processing.
 
  > Note: only Linux and Mac OS were tested with respect to the installation process. If you are considering using CAMSA on windows -- please let us know, so we can use your help in testing it out and making available for everyone else.
 
