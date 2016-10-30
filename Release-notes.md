@@ -1,5 +1,10 @@
-Here is the list of notes and the overview of changes, that happen to CAMSA.
+Here is the list of notes and the overview of changes, that happen to CAMSA. The full list of releases with relative links to the corresponding sections.
 
+* [1.0.0](#100)
+* [1.0.0b1](#100b1)
+
+1.0.0
+--
 
 
 1.0.0b1
