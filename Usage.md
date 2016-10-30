@@ -1,6 +1,8 @@
 CAMSA is primarily written in Python programming language and is distributed via PyPI. This allows for the seamless installation process and further usage. During the [installation](https://github.com/compbiol/CAMSA/wiki/Installation) process all runnable scripts are automatically added to the path of the user (system), where CAMSA in installed. 
 
+If scaffold assemblies, that one wishes to process with CAMSA, are not in the CAMSA format of sets of assembly points, input can be prepared into CAMSA suitable using built-in conversion scripts. Please refer to the [input wiki page](https://github.com/compbiol/CAMSA/wiki/Input) for more details.
 
+Running CAMSA
 --
 Once you have the input prepared in the CAMSA assembly points format, the actual execution of CAMSA (with no additional options) is very simple and straightforward:
 
@@ -71,6 +73,3 @@ Below is the output of CAMSA being run with ``-h``/``--help`` flags, that explai
                         Format string for python logger.
 
 ```
-
-Preparing output
---
