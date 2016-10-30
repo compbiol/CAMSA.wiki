@@ -31,3 +31,18 @@ Fields description:
 
 The order of fields is determined by the header, so, theoretically, there are no restrictions on how you can organize the input file, but we recommend to stick with the shown order for the main fields. There are no restrictions on the additional optional fields, that can be thrown into the input files, as they will simply be ignored. 
 
+Preparing input
+--
+CAMSA input format is described on the [input wiki page](https://github.com/compbiol/CAMSA/wiki/Input). This format is not common for conventional scaffolders, and thus some data preparation can be in order for CAMSA to be able to process it. We include multiple built-in conversion scripts, that can automate the translation of the more common scaffold assemblies formats (FASTA, AGPv2.0, GRIMM etc) into the CAMSA one.
+
+The overall usage description for these conversion utils is as follows:
+
+    xxx2camsa_points.py args
+
+where ``xxx`` stands for the format, that input scaffold assembly is in. For each specific conversion util script on all supported format script please refer to the [utils wiki page](https://github.com/compbiol/CAMSA/wiki/Utils).
+
+Quick links: 
+
+* [FASTA utils](https://github.com/compbiol/CAMSA/wiki/Utils-FASTA)
+* [AGPv2.0 utils](https://github.com/compbiol/CAMSA/wiki/Utils-AGP)
+* [GRIMM utils](https://github.com/compbiol/CAMSA/wiki/Utils-GRIMM)
