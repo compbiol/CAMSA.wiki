@@ -103,4 +103,18 @@ In individual assemblies section, we provide a separate table for each individua
 Such overview allows one to filter by multiple parameters and obtain specific subsets of assembly points in each individual assembly and thus narrow the scope of further analysis of the corresponding genomic region.
 
 ####Aggregated assembly points
+![](https://cloud.githubusercontent.com/assets/1204593/19840084/d39eb50a-9ec4-11e6-833f-abe948a54d25.png)
 
+This table section provides a most comprehensive view over all of the assembly points in all input scaffold assemblies. This table features built-in DataTables filter options. In addition to that, a separate (collapsable) advanced search panel is provided, allowing for regexp filtering/keeping with logical ``or`` and ``and`` operators with respect to multiple columns. This set allows one to focus on any (sub)set of assembly point in the input assemblies for further processing and analysis.
+
+The (filtered) table can be exported at any point in two possible ways:
+* as set of assembly points
+* as a JSON representation of a Scaffold Assembly Graph, suitable for further Cytoscape processing
+
+####Visualization
+![](https://cloud.githubusercontent.com/assets/1204593/19840209/9a77798a-9ec7-11e6-9b5b-a5a790c5dcce.png)
+Interactive HTML report produced by CAMSA employs Cytoscape.js JavaScript library to enable Scaffold Assembly (sub)graph visualization. We provide a set of 3 layouts to utilize in graph visualization:
+
+* grid (fastest, but least pretty)
+* dagre (quite fast, quite pretty)
+* cose-bilkent (slowest, prettiest)
