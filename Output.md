@@ -57,7 +57,7 @@ Report consists of 5 section:
 
 All tables in the report utilize the DataTables JavaScript library, which makes them responsive, sortable, and searchable.
 
-####per assembly overview
+####Per assembly overview
 ![](https://cloud.githubusercontent.com/assets/1204593/19838438/96b5508c-9ea5-11e6-9b5b-cd50278f7e71.png)
 
 This table provides, alongside assembly short id and its full name, an overview over computed assembly-wise statistics, such as:
@@ -73,3 +73,18 @@ This table provides, alongside assembly short id and its full name, an overview 
 * ``IC``: number of assembly points, that are *in conflicting* within the scaffold assembly
 * ``ISC``: number of assembly points, that are *in semi-conflicting* within the scaffold assembly
 * ``MAP``: percentage of assembly points from the scaffold assembly, that participate by any of its realizations in the merged assembly computed by CAMSA
+
+####Grouped assemblies overview comparison
+![](https://cloud.githubusercontent.com/assets/1204593/19838540/07050448-9ea8-11e6-8de7-f9ff03aa49a9.png)
+
+This graph is powered by Highcharts JavaScript library. Here we group assembly points by their origin: for a given assembly point we compute the subset of input assmeblies that all reported it, and then the graph of such subsets is drawn, where the length of the chart represents the number of assembly points in each subset. We note, that each assembly point is counted only once for each subset of input assemblies containing it (but not for any smaller subset of them). For each assemblies subset we provide the following information:
+
+* total number of assembly points, that were reported by the assemblies subset
+* number of assembly points that participate in the merged saffold assembly and were reported  by the assemblies subset
+* number of assembly points, that are *in conflicting* with respect to this subset of input scaffold assemblies
+* number of asssembly points, that are *in semi-conflicting* with respect to this subset of input scaffold assemblies
+
+####Individual assemblies
+![](https://cloud.githubusercontent.com/assets/1204593/19838691/dc132618-9eaa-11e6-8fdb-7f999272088f.png)
+
+In individual asseblies section 
