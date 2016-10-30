@@ -90,10 +90,9 @@ This script, using NUCmer software will infer assembly points between pairs of s
 
 We remark, that ``fasta2camsa_points.py`` by default creates individual files with assembly points for each input scaffold assembly, but CAMSA doesn't care whether scaffold assemblies are separated into different files or not, as long as the ``origin`` column reflects the source for a specific assembly point. So the mention above CAMSA running command will produce the same results as the command below:
 
-    cat sga.camsa.points soap2.camsa.points scaffmatch.camsa.points sspace.camsa.points > as.camsa.points
     run_camsa.py as.camsa.points -o output_dir
 
-We also note that we use the ``.camsa.points`` extensions for the files, where the information about the assembly points is stored, but as said in the [input wiki page](https://github.com/compbiol/CAMSA/wiki/Input), these files are nothing more that tab-separated text files with headers.
+where ``as.camsa.points`` file contains information about assembly points in all of 4 input assemblies. We also note that we use the ``.camsa.points`` extensions for the files, where the information about the assembly points is stored, but as said in the [input wiki page](https://github.com/compbiol/CAMSA/wiki/Input), these files are nothing more that tab-separated text files with headers.
 
 Once CAMSA is finished running (for this example CAMSA finishes in less than 2(!!!) seconds), the ``output_dir`` will contain all the analysis and merging information produced by CAMSA. For more details about CAMSA output please refer to the [output wiki page](https://github.com/compbiol/CAMSA/wiki/Output), and here we will just who how to obtain merged assembly results in a FASTA format. The command shown below translates CAMSA assembly points that constitute the *merged* assembly into FASTA sequences, using the ``contigs.fasta`` file as the source or the actual sequence information.
 
