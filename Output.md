@@ -77,14 +77,20 @@ This table provides, alongside assembly short id and its full name, an overview 
 ####Grouped assemblies overview comparison
 ![](https://cloud.githubusercontent.com/assets/1204593/19838540/07050448-9ea8-11e6-8de7-f9ff03aa49a9.png)
 
-This graph is powered by Highcharts JavaScript library. Here we group assembly points by their origin: for a given assembly point we compute the subset of input assmeblies that all reported it, and then the graph of such subsets is drawn, where the length of the chart represents the number of assembly points in each subset. We note, that each assembly point is counted only once for each subset of input assemblies containing it (but not for any smaller subset of them). For each assemblies subset we provide the following information:
+This graph is powered by Highcharts JavaScript library. Here we group assembly points by their origin: for a given assembly point we compute the subset of input assemblies that all reported it, and then the graph of such subsets is drawn, where the length of the chart represents the number of assembly points in each subset. We note, that each assembly point is counted only once for each subset of input assemblies containing it (but not for any smaller subset of them). For each assemblies subset we provide the following information:
 
 * total number of assembly points, that were reported by the assemblies subset
-* number of assembly points that participate in the merged saffold assembly and were reported  by the assemblies subset
+* number of assembly points that participate in the merged scaffold assembly and were reported  by the assemblies subset
 * number of assembly points, that are *in conflicting* with respect to this subset of input scaffold assemblies
-* number of asssembly points, that are *in semi-conflicting* with respect to this subset of input scaffold assemblies
+* number of assembly points, that are *in semi-conflicting* with respect to this subset of input scaffold assemblies
+
+The image can be altered by enabling/disabling certain metrics and further exported in multiple formats.
 
 ####Individual assemblies
 ![](https://cloud.githubusercontent.com/assets/1204593/19838691/dc132618-9eaa-11e6-8fdb-7f999272088f.png)
 
-In individual asseblies section 
+In individual assemblies section, we provide a separate table for each individual assembly (in the collapsible frame), where each assembly point is represented as a separate row.
+Such overview allows one to filter by multiple parameters and obtain specific subsets of assembly points in each individual assembly and thus narrow the scope of further analysis of the corresponding genomic region.
+
+####Aggregated assembly points
+
