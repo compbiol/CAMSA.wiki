@@ -15,7 +15,7 @@ Below is the output of CAMSA being run with ``-h``/``--help`` flags, that explai
   usage: run_camsa.py [-h] [-c CONFIG] [--c-cw-exact C_CW_EXACT]
                     [--c-cw-candidate C_CW_CANDIDATE]
                     [--c-merging-cw-min C_MERGING_CW_MIN]
-                    [--c-merging-strategy {progressive-merging,maximal-matching}]
+                    [--c-merging-strategy {greedy,maximal-matching}]
                     [--c-merging-cycles] [--version] [-o O_DIR]
                     [--o-merged-format O_MERGED_FORMAT]
                     [--o-subgroups-format O_SUBGROUPS_FORMAT]
