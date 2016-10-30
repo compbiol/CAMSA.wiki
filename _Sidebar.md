@@ -7,10 +7,12 @@
 ###[Usage](https://github.com/compbiol/CAMSA/wiki/Usage)
 ###[Output](https://github.com/compbiol/CAMSA/wiki/Output)
 
-* [Interactive HTML report](https://github.com/compbiol/CAMSA/wiki/Interactive-HTML-report)
-* [Text](https://github.com/compbiol/CAMSA/wiki/Text)
-* [Cytospace](https://github.com/compbiol/CAMSA/wiki/Cytoscape)
-* [Graphviz](https://github.com/compbiol/CAMSA/wiki/Graphviz)
+* [Interactive HTML report](https://github.com/compbiol/CAMSA/wiki/Output#reporthtml)
+* [Text](https://github.com/compbiol/CAMSA/wiki/Output#text)
+* [Cytospace](https://github.com/compbiol/CAMSA/wiki/Output#cytoscape)
+* [Graphviz](https://github.com/compbiol/CAMSA/wiki/Output#graphviz)
+* [FASTA](https://github.com/compbiol/CAMSA/wiki/Output#fasta)
+* [AGP](https://github.com/compbiol/CAMSA/wiki/Output#agp)
 
 ###[Utils](https://github.com/compbiol/CAMSA/wiki/Utils)
 ###[Troubleshooting](https://github.com/compbiol/CAMSA/wiki/Troubleshooting)
