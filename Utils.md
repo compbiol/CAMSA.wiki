@@ -15,4 +15,4 @@ GRIMM
 --
 While usually used for working with gene orders in the area of phylogenetics and ancestral genome reconstruction, GRIMM format can be used to describe a scaffold assembly as an oriented order of scaffolds along chromosomes. We note that GRIMM does not support semi/un-oriented assembly points, nor does it provide information about gaps.
 
-To get the ``grimm2camsa_points.py`` script please contact our lab (aganezov[at]gwu.edu) directly, as this script is not currently included in the CAMSA distribution, but will be shortly.
+To get the pre-release version of ``grimm2camsa_points.py`` script please contact our lab (aganezov[at]gwu.edu) directly, as this script is not currently included in the CAMSA distribution, but will be shortly.
