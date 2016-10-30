@@ -55,3 +55,21 @@ Report consists of 5 section:
 * aggregated assembly points
 * visualization of SAG, corresponding to a (sub)set of assembly points
 
+All tables in the report utilize the DataTables JavaScript library, which makes them responsive, sortable, and searchable.
+
+####per assembly overview
+![](https://cloud.githubusercontent.com/assets/1204593/19838438/96b5508c-9ea5-11e6-9b5b-cd50278f7e71.png)
+
+This table provides, alongside assembly short id and its full name, an overview over computed assembly-wise statistics, such as:
+
+* ``#Aps``:total number of assembly points
+* ``Orientation``:
+    * ``O``: number of *oriented* assembly points in the scaffold assembly
+    * ``SO``: number of *semi-oriented* assembly points in the scaffold assembly
+    * ``U``: number of *unoriented* assembly points in the scaffold assembly
+* ``NC``: number of assembly point, that do not conflict with any other assembly
+* ``OC``: number of assembly points, that are *out conflicting* in the scaffold assembly
+* ``OSC``: number of assembly points, that are *out semi-conflicting* in the scaffold assembly
+* ``IC``: number of assembly points, that are *in conflicting* within the scaffold assembly
+* ``ISC``: number of assembly points, that are *in semi-conflicting* within the scaffold assembly
+* ``MAP``: percentage of assembly points from the scaffold asembly, that participate by any of its realizations in the merged assembly computed by CAMSA
