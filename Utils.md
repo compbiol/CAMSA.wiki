@@ -8,7 +8,7 @@ This section describes a set of utility scripts, that are designed to work with 
 
 >Note, that installation of BioPython package prompted by this command shall be performed in the same environment, in which CAMSA was installed.
 
-AGPv2.0
+AGP
 --
 
 GRIMM
