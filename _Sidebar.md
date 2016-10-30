@@ -1,6 +1,6 @@
 ###[Home](https://github.com/compbiol/CAMSA/wiki)
 ###[Installation](https://github.com/compbiol/CAMSA/wiki/Installation)
-###[Usage](https://github.com/compbiol/CAMSA/wiki/Input)
+###[Input](https://github.com/compbiol/CAMSA/wiki/Input)
 ###[Usage](https://github.com/compbiol/CAMSA/wiki/Usage)
 ###[Utils](https://github.com/compbiol/CAMSA/wiki/Utils)
 ###[Troubleshooting](https://github.com/compbiol/CAMSA/wiki/Troubleshooting)
