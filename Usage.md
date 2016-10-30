@@ -73,3 +73,30 @@ Below is the output of CAMSA being run with ``-h``/``--help`` flags, that explai
                         Format string for python logger.
 
 ```
+
+Example
+--
+CAMSA package is equipped with several examples. Here we are going to demonstrate how to run CAMSA on GAGE1 example: a set of 4 scaffold assemblies obtained by ScaffMatch, SOAPdenovo2, SGA, SSPACE on the *S. Aureus* contig assembly (produced by Allpaths-LG) using the same shortjump library. 
+
+All of the corresponding fasta files were translated into CAMSA assembly points using the following command:
+
+    fasta2camsa_points.py contigs.fasta scaffmatch.fasta sga.fasta soap2.fasta sspace.fasta -o .
+
+where ``contigs.fasta`` is the Allpaths-LG contig-stage assembly of *S. Aureus* and other ``xxx.fasta`` files represent the scaffold assemblies obtained by the the corresponding ``xxx`` scaffolder.
+
+This script, using NUCmer software will infer assembly points between pairs of scaffolds in each assembly and create 4 files: ``soap2.camsa.points``, ``sga.camsa.points``, ``sspace.camsa.points``, ``scaffmatch.camsa.points``. The corresponding ``.camsa.points`` file can be found in CAMSA distribution in the ``camsa/examples/gage/exp1/`` subfolder. From now on we consider that this subfolder is the working directory. Once these files are located, CAMSA can be run:
+
+    run_camsa.py sga.camsa.points sspace.camsa.points scaffmatch.camsa.points soap2.camsa.points -o output_dir
+
+We remark, that ``fasta2camsa_points.py`` by default creates individual files with assembly points for each input scaffold assembly, but CAMSA doesn't care whether scaffold assemblies are separated into different files or not, as long as the ``origin`` column reflects the source for a specific assembly point. So the mention above CAMSA running command will produce the same results as the command below:
+
+    cat sga.camsa.points soap2.camsa.points scaffmatch.camsa.points sspace.camsa.points > as.camsa.points
+    run_camsa.py as.camsa.points -o output_dir
+
+We also note that we use the ``.camsa.points`` extensions for the files, where the information about the assembly points is stored, but as said in the [input wiki page](https://github.com/compbiol/CAMSA/wiki/Input), these files are nothing more that tab-separated text files with headers.
+
+Once CAMSA is finished running (for this example CAMSa finishes in less than 2(!!!) seconds), the ``output_dir`` will contain all the analysis and merging information produced by CAMSA. For more details about CAMSA output please refer to the [output wiki page](https://github.com/compbiol/CAMSA/wiki/Output), and here we will just who how to obtain merged assembly results in a FASTA format. The command shown below translates CAMSA assembly points that constitute the *merged* assembly into FASTA sequences, using the ``contigs.fasta`` file as the source or the actual sequence information.
+
+    camsa_points2fasta.py --points output_dir/merged/merged.camsa.points --fasta contigs.fasta -o merged.fasta
+
+For more details on different conversion utils provided with CAMSA please refer to the dedicated [utils wiki page](https://github.com/compbiol/CAMSA/wiki/Utils).
