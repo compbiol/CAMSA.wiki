@@ -1,4 +1,4 @@
-CAMSA employs its own format for working with scaffold assemblies, and thus we provide a set of utility scripts to help researchers convert scaffold assemblies from various formats to CAMSA and back. Some utils depend on additional python packages (e.g, ``fasta2camsa_points.py`` utilizes BioPython), and their installation shall be performed.
+CAMSA employs its own format for working with scaffold assemblies, and thus we provide a set of utility scripts to help researchers convert scaffold assemblies from various formats to CAMSA and back. Some utils depend on additional python packages (e.g, ``fasta2camsa_points.py`` utilizes BioPython and MUMmer), and their installation shall be performed.
 
 FASTA
 --
