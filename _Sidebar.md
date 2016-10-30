@@ -7,7 +7,7 @@
 ###[Usage](https://github.com/compbiol/CAMSA/wiki/Usage)
 ###[Output](https://github.com/compbiol/CAMSA/wiki/Output)
 
-* [Interactive HTML](https://github.com/compbiol/CAMSA/wiki/Interactive-HTML)
+* [Interactive HTML](https://github.com/compbiol/CAMSA/wiki/Interactive-HTML-report)
 * [Text](https://github.com/compbiol/CAMSA/wiki/Text)
 * [Cytospace](https://github.com/compbiol/CAMSA/wiki/Cytoscape)
 * [Graphviz](https://github.com/compbiol/CAMSA/wiki/Graphviz)
