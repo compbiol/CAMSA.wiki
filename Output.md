@@ -1,4 +1,14 @@
-On each execution CAMSA generates multiple files in the directory specified as ``output`` with a flag ``-o`` in the command line invocation. If no ``output`` directory name is given, it is automatically named as ``camsa_{date}``. The structure of the output directory is shown below:
+On each execution CAMSA generates multiple files in the directory specified as ``output`` with a flag ``-o`` in the command line invocation. If no ``output`` directory name is given, it is automatically named as ``camsa_{date}``. 
+
+Quick anchor links:
+
+* [Interactive HTML report]()
+* [Text]()
+* [FASTA]()
+* [Cytospace]()
+* [Graphviz]()
+
+The structure of the output directory is shown below:
 
     .output\
     +-- input
