@@ -19,8 +19,8 @@ Below is the output of CAMSA being run with ``-h``/``--help`` flags, that explai
                     [--c-merging-cycles] [--version] [-o O_DIR]
                     [--o-merged-format O_MERGED_FORMAT]
                     [--o-subgroups-format O_SUBGROUPS_FORMAT]
-                    [--o-conflicts-format O_CONFLICTS_FORMAT]
-                    [--o-initial-format O_INITIAL_FORMAT]
+                    [--o-collapsed-format O_COLLAPSED_FORMAT]
+                    [--o-original-format O_ORIGINAL_FORMAT]
                     [--c-logging-level {0,10,20,30,40,50}]
                     [--c-logging-formatter-entry C_LOGGING_FORMATTER_ENTRY]
                     points [points ...]
@@ -62,10 +62,11 @@ Below is the output of CAMSA being run with ``-h``/``--help`` flags, that explai
                         The CAMSA-out formatting for the merged scaffold assemblies in a form of CAMSA points.
   --o-subgroups-format O_SUBGROUPS_FORMAT
                         The CAMSA-out formatting for the merged scaffold assemblies in a form of CAMSA points.
-  --o-conflicts-format O_CONFLICTS_FORMAT
+   --o-collapsed-format O_COLLAPSED_FORMAT
                         The CAMSA-out formatting for the collapsed assembly points and their computed conflicts.
-  --o-initial-format O_INITIAL_FORMAT
+  --o-original-format O_ORIGINAL_FORMAT
                         The CAMSA-out formatting for the non-collapsed assembly points and their computed conflicts.
+
   --c-logging-level {0,10,20,30,40,50}
                         Logging level for CAMSA.
                         DEFAULT: 20
