@@ -27,7 +27,7 @@ Fields description:
 **optional**
 
 * ``gap_size``: integer value `(>=0/?)`, determining a gap size between two assembled scaffolds.
-* ``cw``:       confidence weight, of the reported assembly point `([0, 1]/?)`. By default for oriented assembly points ``cw``=1, while for semi-oriented and non-oriented assembly points realizations ``cw``=0.75. These values can be overwritten in CAMSA, please refer to [usage wiki page](https://github.com/compbiol/CAMSA/wiki/Usage) for more details.
+* ``cw``:       confidence weight, of the reported assembly point `([0, 1]/?)`. By default for oriented assembly points ``cw``=1, while for semi-oriented and non-oriented assembly points realizations ``cw``=0.75. These values can be overwritten in CAMSA, please refer to [usage wiki page](https://github.com/compbiol/CAMSA/wiki/Usage) on how to do so and more.
 
-The order of fields is determined by the header, so, theoretically, there are no restrictions on how you can organize the input file, but we recommend to stick with the shown order for the main fields. There are no restrictions on the additional optional fields, that can be thrown into the input files, as they will simply be ignore. 
+The order of fields is determined by the header, so, theoretically, there are no restrictions on how you can organize the input file, but we recommend to stick with the shown order for the main fields. There are no restrictions on the additional optional fields, that can be thrown into the input files, as they will simply be ignored. 
 
