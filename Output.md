@@ -43,6 +43,15 @@ On each execution CAMSA generates multiple files in the directory specified as `
 * ``original.camsa.points``: a set of all of the assembly points in all of the input assemblies with assigned original assembly points ids.
 * ``collapsed.camsa.points``: a set of all unique assembly points in all of the input assemblies, with assigned collapsed ids, a reference to the original points ids, that each collapsed point is comprised of, as well as with the information about all the conflicts, that each collapsed assembly point (and consequently all the original assembly points that this one is comprised of) assembly is involved in.
 
-report.html
+Report.html
 --
 An interactive HTML, JavaScript, CSS powered document, that contains the information about all the comparative metrics, computed for the input assemblies as well as for individual assembly points. 
+
+Report consists of 5 section:
+
+* per assembly overview
+* grouped assemblies overview comparison
+* individual assemblies
+* aggregated assembly points
+* visualization of SAG, corresponding to a (sub)set of assembly points
+
