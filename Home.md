@@ -39,24 +39,13 @@ Eash assembly must be represented as a set of assemblies points in TSF files, us
     A1        s2      -          s3      +          ?           ?
     ...
 
-
-Fields description:
-
-* ``origin``:   ``id`` of the assembly, that produced a corresponding assembly point.
-* ``seq1``:     ``id`` of the first fragment, that participates in the assembly point.
-* ``seq1_or``:  relative orientation `(+/-/?)`, of the first fragment in the assembly point. 
-* ``seq2``:     ``id`` of the second fragment, that participates in the assembly point.
-* ``seq2_or``:  relative orientation `(+/-/?)`, of the second fragment in the assembly point. 
-* ``gap_size``: integer value `(>=0/?)`, determining a gap size between two assembled fragments.
-* ``cw``:       confidence weight, of the reported assembly point `([0, 1]/?)`
-
 CAMSA also provides a set of built-in scripts, that allow one to translate other scaffold assembly formats (i.e., [FASTA](https://en.wikipedia.org/wiki/FASTA_format), [AGPv2.0](https://www.ncbi.nlm.nih.gov/assembly/agp/AGP_Specification/), [GRIMM](http://grimm.ucsd.edu/GRIMM/), etc) into CAMSA format, and vice-versa (when possible). For more details please refer to the [input wiki page](https://github.com/compbiol/CAMSA/wiki/Input).
 
 Usage
 --
 CAMSA is very straightforward to use: installation process adds several executable scripts to your (python)path, which either execute CAMSA itself, or some of its utilities. Basic CAMSA usage is
 
-    run_camsa.py as1.camsa.points as2.camsa.points ... -o output_dir
+    run_camsa.py f1.camsa.points f2.camsa.points ... -o output_dir
 
 This command would run CAMSA in both comparative and merging modes, producing extensive comparative assembly reports as well as a merged assembly. For more details on running CAMSA please refer to the [usage wiki page](https://github.com/aganezov/CAMSA/wiki/Usage).
 
