@@ -63,7 +63,7 @@ All tables in the report utilize the DataTables JavaScript library, which makes 
 This table provides, alongside assembly short id and its full name, an overview over computed assembly-wise statistics, such as:
 
 * ``#Aps``:total number of assembly points
-* ``Orientation``:
+* ``Orientedness``:
     * ``O``: number of *oriented* assembly points in the scaffold assembly
     * ``SO``: number of *semi-oriented* assembly points in the scaffold assembly
     * ``U``: number of *unoriented* assembly points in the scaffold assembly
@@ -72,4 +72,4 @@ This table provides, alongside assembly short id and its full name, an overview 
 * ``OSC``: number of assembly points, that are *out semi-conflicting* in the scaffold assembly
 * ``IC``: number of assembly points, that are *in conflicting* within the scaffold assembly
 * ``ISC``: number of assembly points, that are *in semi-conflicting* within the scaffold assembly
-* ``MAP``: percentage of assembly points from the scaffold asembly, that participate by any of its realizations in the merged assembly computed by CAMSA
+* ``MAP``: percentage of assembly points from the scaffold assembly, that participate by any of its realizations in the merged assembly computed by CAMSA
