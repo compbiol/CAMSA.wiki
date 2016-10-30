@@ -2,7 +2,7 @@
 ###[Installation](https://github.com/compbiol/CAMSA/wiki/Installation)
 ###[Input](https://github.com/compbiol/CAMSA/wiki/Input)
 
-* [Assembly points](https://github.com/compbiol/CAMSA/wiki/Assembly_points)
+* [Assembly points](https://github.com/compbiol/CAMSA/wiki/Assembly-points)
 
 ###[Usage](https://github.com/compbiol/CAMSA/wiki/Usage)
 ###[Utils](https://github.com/compbiol/CAMSA/wiki/Utils)
