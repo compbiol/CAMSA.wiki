@@ -95,7 +95,7 @@ We remark, that ``fasta2camsa_points.py`` by default creates individual files wi
 
 We also note that we use the ``.camsa.points`` extensions for the files, where the information about the assembly points is stored, but as said in the [input wiki page](https://github.com/compbiol/CAMSA/wiki/Input), these files are nothing more that tab-separated text files with headers.
 
-Once CAMSA is finished running (for this example CAMSa finishes in less than 2(!!!) seconds), the ``output_dir`` will contain all the analysis and merging information produced by CAMSA. For more details about CAMSA output please refer to the [output wiki page](https://github.com/compbiol/CAMSA/wiki/Output), and here we will just who how to obtain merged assembly results in a FASTA format. The command shown below translates CAMSA assembly points that constitute the *merged* assembly into FASTA sequences, using the ``contigs.fasta`` file as the source or the actual sequence information.
+Once CAMSA is finished running (for this example CAMSA finishes in less than 2(!!!) seconds), the ``output_dir`` will contain all the analysis and merging information produced by CAMSA. For more details about CAMSA output please refer to the [output wiki page](https://github.com/compbiol/CAMSA/wiki/Output), and here we will just who how to obtain merged assembly results in a FASTA format. The command shown below translates CAMSA assembly points that constitute the *merged* assembly into FASTA sequences, using the ``contigs.fasta`` file as the source or the actual sequence information.
 
     camsa_points2fasta.py --points output_dir/merged/merged.camsa.points --fasta contigs.fasta -o merged.fasta
 
