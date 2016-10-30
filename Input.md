@@ -40,9 +40,3 @@ The overall usage description for these conversion utils is as follows:
     xxx2camsa_points.py args
 
 where ``xxx`` stands for the format, that input scaffold assembly is in. For each specific conversion util script on all supported format script please refer to the [utils wiki page](https://github.com/compbiol/CAMSA/wiki/Utils).
-
-Quick links: 
-
-* [FASTA utils](https://github.com/compbiol/CAMSA/wiki/Utils-FASTA)
-* [AGPv2.0 utils](https://github.com/compbiol/CAMSA/wiki/Utils-AGP)
-* [GRIMM utils](https://github.com/compbiol/CAMSA/wiki/Utils-GRIMM)
